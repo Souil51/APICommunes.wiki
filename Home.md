@@ -24,8 +24,46 @@ https://api.mcherrier.fr/api/elu/regions?filters=nom%20like%20Alpes
 
 Permet de récupère les régions dont le nom contient "Alpes"
 
-### azertyuiop
+### Fonctionnement
+Les filtres fonctionnent en instruction
 
+Il est possible d'utiliser plusieurs instructions en utilisant 2 mots clés : `and` et `or`
+
+
+Une instruction permet de filtrer sur chaque élément d'un objet (le code, le nom, le prénom, la date...)
+
+Une instruction est composé comme cela : `CHAMPS OPERATEUR VALEUR`
+
+### Champs filtrable
+Région : 
+* code
+* nom
+
+Département :
+* code
+* nom
+* coderegion
+
+Commune :
+* codeinsee
+* codepostal
+* nom
+* nomcomplet
+* article
+* codedepartement
+
+Elu / Maire :
+* nom
+* prenom
+* sexe
+* codeinsee
+* typeelu
+* etiquette
+* qualite
+
+### Opérateurs :
+* a
+* * b
 
 # API
 ## Régions
