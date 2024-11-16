@@ -27,9 +27,6 @@ Permet de récupère les régions dont le nom contient "Alpes"
 ### Fonctionnement
 Les filtres fonctionnent en instruction
 
-Il est possible d'utiliser plusieurs instructions en utilisant 2 mots clés : `and` et `or`
-
-
 Une instruction permet de filtrer sur chaque élément d'un objet (le code, le nom, le prénom, la date...)
 
 Une instruction est composé comme cela : `CHAMPS OPERATEUR VALEUR`
@@ -58,12 +55,26 @@ Elu / Maire :
 * sexe
 * codeinsee
 * typeelu
+* datedebut (format dd-MM-yyyy, ex: 31-12-2023)
+* datefin (format dd-MM-yyyy, ex: 31-12-2023)
 * etiquette
 * qualite
 
 ### Opérateurs :
-* a
-* * b
+* `eq` : égalité
+* `noteq` : inégalité
+* `like` : contient
+* `notlike` : ne contient pas
+* `starts` : commence par
+* `ends` : finit par
+* `gt` : supérieur à
+* `gte` : supérieur ou égal à
+* `lt` : inférieur à
+* `lte` : inférieur ou étal à
+
+### Exemples :
+* Nom d'un maire : `nom eq DUPONT`, `prenom like pierre`
+* Date d'un élu : `datefin gt 01-01-2020`
 
 # API
 ## Régions
