@@ -22,9 +22,9 @@ Il est possible de filtrer les données en utilisant le paramètre d'URL filters
 Exemple : 
 https://api.mcherrier.fr/api/elu/regions?filters=nom%20like%20Alpes
 
-/!\ Dans une URL il faut remplacer les espaces par les caractères `%20`
-
 Permet de récupère les régions dont le nom contient "Alpes"
+
+/!\ Dans une URL il faut remplacer les espaces par les caractères `%20`
 
 ### Fonctionnement
 Les filtres fonctionnent en instruction
