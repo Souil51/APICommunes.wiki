@@ -22,6 +22,8 @@ Il est possible de filtrer les données en utilisant le paramètre d'URL filters
 Exemple : 
 https://api.mcherrier.fr/api/elu/regions?filters=nom%20like%20Alpes
 
+/!\ Dans une URL il faut remplacer les espaces par les caractères `%20`
+
 Permet de récupère les régions dont le nom contient "Alpes"
 
 ### Fonctionnement
@@ -33,32 +35,32 @@ Une instruction est composé comme cela : `CHAMPS OPERATEUR VALEUR`
 
 ### Champs filtrable
 Région : 
-* code
-* nom
+* `code`
+* `nom`
 
 Département :
-* code
-* nom
-* coderegion
+* `code`
+* `nom`
+* `coderegion`
 
 Commune :
-* codeinsee
-* codepostal
-* nom
-* nomcomplet
-* article
-* codedepartement
+* `codeinsee`
+* `codepostal`
+* `nom`
+* `nomcomplet`
+* `article`
+* `codedepartement`
 
 Elu / Maire :
-* nom
-* prenom
-* sexe
-* codeinsee
-* typeelu
-* datedebut (format dd-MM-yyyy, ex: 31-12-2023)
-* datefin (format dd-MM-yyyy, ex: 31-12-2023)
-* etiquette
-* qualite
+* `nom`
+* `prenom`
+* `sexe`
+* `codeinsee`
+* `typeelu`
+* `datedebut `(format dd-MM-yyyy, ex: 31-12-2023)
+* `datefin `(format dd-MM-yyyy, ex: 31-12-2023)
+* `etiquette`
+* `qualite`
 
 ### Opérateurs :
 * `eq` : égalité
@@ -86,7 +88,7 @@ Paramètres URL : **page, pageSize, filters, light**
 ### Région unique
 https://api.mcherrier.fr/api/elu/regions/{codeRegion}
 
-codeRegion : se récupère via la requête précédente
+`codeRegion `: se récupère via la requête précédente
 
 Paramètres URL : **light**
 
@@ -99,7 +101,7 @@ Paramètres URL : **page, pageSize, filters, light**
 ### Département unique
 https://api.mcherrier.fr/api/elu/departements/{codeDepartement}
 
-codeDepartement : se récupère via la requête précédente
+`codeDepartement `: se récupère via la requête précédente
 
 Paramètres URL : **light**
 
